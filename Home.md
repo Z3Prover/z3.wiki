@@ -25,11 +25,11 @@ The Z3 downloads on this site are available from github under the MIT license.
 * Download [pre-compiled binaries](http://z3.codeplex.com/releases) for Windows
 * Supported platforms: Windows, OSX, Linux and FreeBSD
 * Download nightly builds for 
-** [Windows (32 bit)](http://z3.codeplex.com/releases/view/101914), [Windows (64 bit)](http://z3.codeplex.com/releases/view/101912), 
-** [OSX (64 bit)](http://z3.codeplex.com/releases/view/101918), 
-** [Linux Ubuntu (32 bit)](http://z3.codeplex.com/releases/view/101913), [Linux Ubuntu (64 bit)](http://z3.codeplex.com/releases/view/101911), 
-** [Linux Debian (64 bit)](http://z3.codeplex.com/releases/view/101916), 
-** [FreeBSD (64 bit)](http://z3.codeplex.com/releases/view/101907).
+  * [Windows (32 bit)](http://z3.codeplex.com/releases/view/101914), [Windows (64 bit)](http://z3.codeplex.com/releases/view/101912), 
+  * [OSX (64 bit)](http://z3.codeplex.com/releases/view/101918), 
+  * [Linux Ubuntu (32 bit)](http://z3.codeplex.com/releases/view/101913), [Linux Ubuntu (64 bit)](http://z3.codeplex.com/releases/view/101911), 
+  * [Linux Debian (64 bit)](http://z3.codeplex.com/releases/view/101916), 
+  * [FreeBSD (64 bit)](http://z3.codeplex.com/releases/view/101907).
 * Z3 source code can be compiled using Visual Studio, g++ and clang++
 
 # Contribute
