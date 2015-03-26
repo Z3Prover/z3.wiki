@@ -9,7 +9,7 @@
 * [Python symbolic exploration using Z3](https://github.com/thomasjball/PyExZ3)
 
 # Background
-* Browse our [Slides], read our [Papers|Publications]
+* Browse our [Slides](Slides), read our [Papers](Publications)
 * Papers citing Z3 at [Google Scholar](http://scholar.google.com/scholar?cites=4828743947843773221&as_sdt=5,48&sciodt=0,48&hl=en)
 * [Watch Z3 on Channel 9](http://channel9.msdn.com/posts/Peli/The-Z3-Constraint-Solver/)
 
