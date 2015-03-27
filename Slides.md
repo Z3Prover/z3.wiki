@@ -1,4 +1,4 @@
-# Slide
+# Slides
 
 ## Introductory
 
