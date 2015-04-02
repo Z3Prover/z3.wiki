@@ -16,7 +16,6 @@
 <li>Nikolaj Bjørner, Ken McMillan and Andrey Rybalchenko.<em>On Solving Universally Quantified Horn Clauses</em>.  SAS 2013</li>
 <li>Nikolaj Bjørner, Ken McMillan, Andrey Rybalchenko.<a class=invalidLink href="http://research.microsoft.com/en-us/people/nbjorner/bmr-smt.pdf" target=_self onClick="stc(this, 43)">Program Verification as Satisfiability Modulo Theories</a>.  SMT workshop 2012.&nbsp;<a class=invalidLink href="http://research.microsoft.com/en-us/people/nbjorner/smt-2012-7-1.pptx" target=_self onClick="stc(this, 44)">Slides</a></li>
 <li>Nikolaj Bjørner, Vijay Ganesh, Raphael Michel, Margus Veanes. <a class=invalidLink href="http://research.microsoft.com/en-us/people/nbjorner/smtlibstr.pdf" target=_self onClick="stc(this, 45)">An SMT-liB Format for Sequences and Regular Expressions.</a> SMT workshop 2012.</li>
-<li>Anh-Dung Phan, Nikolaj Bjørner, David Monniaux.<a class=invalidLink href="/en-us/people/nbjorner/qt-smt2012.pdf" target=_self onClick="stc(this, 46)">Anatomy of Alternating Quantifier Satisfiability</a>.  SMT workshop 2012.</li>
 <li>Leonardo de Moura and Grant Passmore. <em>Computation in real closed infinitesimal and transcendental extensions of the rationals</em>. In Automated Deduction - CADE-24, 24th International Conference on Automated Deduction, Lake Placid, New York, June 9-14,
  2013, Proceedings, 2013. [ <a href="http://z3.codeplex.com/wikipage?title=CADE24">
 http</a>&nbsp;] </li><li>Leonardo de Moura and Grant Passmore. <em>The Strategy Challenge in SMT Solving</em>, volume 7788 of
