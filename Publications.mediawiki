@@ -108,18 +108,3 @@ http</a>&nbsp;] </li><li>Leonardo de Moura and Grant Passmore. <em>The Strategy 
 </li></ol>
 </div>
 <div></div>
-
-* Nikolaj Bjørner and Karthick Jayaraman.Checking Cloud Contracts in Microsoft Azure.  Invited paper for ICDCIT February, 2015.
-* Karthick Jayaraman, Nikolaj Bjorner, Geoff Outhred, and Charlie Kaufman. Automated Analysis and Debugging of Network Connectivity Policies. 
-* Nikolaj Bjørner and Anh-Dung Phan and Lars Fleckenstein.nu-Z: An Optimizing SMT Solver.  TACAS 2015.
-* Nikolaj Bjørner and Arie Gurfinkel. Property Directed Polyhedral Abstraction. VMCAI 2015.
-* Nikolaj Bjørner and Anh-Dung Phan. newZ: Maximal Satisfaction with Z3. Invited paper, SCSS 2014.
-* Josh Berdine and Nikolaj Bjørner. Computing All Implied Equalities via SMT-based Partition Refinement. IJCAR 2014. Technical Report.
-* Margus Veanes, Nikolaj Bjørner, Lev Nachmanson and Sergey Bereg. Monadic Decomposition.  CAV 2014.
-* Shachar Itzhaky, Nikolaj Bjørner, Thomas Reps, Mooly Sagiv, and Aditya Thakur. Property Directed Shape Analysis.  CAV 2014.
-* Nuno Lopes, Nikolaj Bjorner, Patrice Godefroid, Karthick Jayaraman, and George Varghese. Checking beliefs in Dynamic Networks. Technical Report. Revised version to appear in NSDI 2015.
-* Nikolaj Bjørner, Konstantin Korovin, Arie Gurfinkel and Ori Lahav. Instantiations, Zippers and EPR Interpolation. N Short paper at LPAR 19.
-* Josh Berdine, Nikolaj Bjørner, Samin Ishtiaq, Jael E. Kriener, Christoph Wintersteiger. Resourceful Reachability as HORN-LA.  LPAR 19. 
-* Nikolaj Bjørner, Ken McMillan and Andrey Rybalchenko. Higher-order Program Verification as Satisfiability Modulo Theories with Algebraic Data-types.  In informal proceedings of HOPA 2013 (workshop on Higher-Order Program Analysis).
-* Nikolaj Bjørner, Ken McMillan and Andrey Rybalchenko.On Solving Universally Quantified Horn Clauses.  SAS 2013
-* Nikolaj Bjørner, Ken McMillan, Andrey Rybalchenko. Program Verification as Satisfiability Modulo Theories.  SMT 
