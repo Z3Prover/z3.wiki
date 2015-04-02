@@ -28,15 +28,15 @@ http</a>&nbsp;] </li><li>Leonardo de Moura and Grant Passmore. <em>The Strategy 
 </li><li>Dejan Jovanović and Leonardo de&nbsp;Moura. Solving non-linear arithmetic. Technical Report MSR-TR-2012-20, Microsoft Research, 2012. [&nbsp;<a href="http://research.microsoft.com/apps/pubs/default.aspx?id=159549">http</a>&nbsp;]
 </li><li>Nikolaj Bj&oslash;rner. Taking Satisfiability to the Next Level with Z3. IJCAR 2012.
 </li><li>Anh-Dung Phan, Nikolaj Bj&oslash;rner, David Monniaux. Anatomy of Alternating Quantifier Satisfiability. SMT workshop 2012. [&nbsp;<a href="http://research.microsoft.com/en-us/people/nbjorner/qt-smt2012.pdf">.pdf</a>&nbsp;]
-</li><li>Krystof Hoder and Nikolaj Bj&oslash;rner. Generalized Property Directed Reachability. In SAT 2012. [<a href="http://research.microsoft.com/en-us/people/nbjorner/z3pdr.pdf">.pdf</a>&nbsp;]
+</li><li>Krystof Hoder and Nikolaj Bj&oslash;rner. Generalized Property Directed Reachability. In SAT 2012. [<a href="http://research.microsoft.com/en-us/people/nbjorner/z3pdr.pdf">.pdf</a>]
 </li><li>Christoph Wintersteiger, Youssef Hamadi, and Leonardo de&nbsp;Moura. Efficiently solving quantified bit-vector formulas.
 <em>Formal Methods in System Design</em>, 2012. [&nbsp;<a href="http://dx.doi.org/10.1007/s10703-012-0156-2">http</a>&nbsp;|
-<a href=" http://research.microsoft.com/en-us/um/people/leonardo/files/ufbv_journal.pdf">
+<a href="http://research.microsoft.com/en-us/um/people/leonardo/files/ufbv_journal.pdf">
 .pdf</a>&nbsp;] </li><li>Nikolaj Bj&oslash;rner and Leonardo de&nbsp;Moura. Tractability and Modern Satisfiability Modulo Theories Solvers. In
-<em>Handbook of Tractability</em>. Cambridge University Press, 2012. [&nbsp;<a href=" http://research.microsoft.com/en-us/um/people/leonardo/files/tractability.pdf">.pdf</a>&nbsp;]
+<em>Handbook of Tractability</em>. Cambridge University Press, 2012. [<a href = "http://research.microsoft.com/en-us/um/people/leonardo/files/tractability.pdf">.pdf</a>]
 </li><li>Krystof Hoder, Nikolaj Bj&oslash;rner, and Leonardo de&nbsp;Moura. muZ - an efficient engine for fixed points with constraints. In
 <em>Computer Aided Verification - 23rd International Conference, CAV 2011, Snowbird, UT, USA, July 14-20, 2011. Proceedings</em>, volume 6806 of
-<em>Lecture Notes in Computer Science</em>, pages 457-462, 2011. [&nbsp;<a href=" http://research.microsoft.com/en-us/um/people/leonardo/files/muze.pdf">.pdf</a>&nbsp;]
+<em>Lecture Notes in Computer Science</em>, pages 457-462, 2011. [<a href="http://research.microsoft.com/en-us/um/people/leonardo/files/muze.pdf">.pdf</a>]
 </li><li>Leonardo de&nbsp;Moura and Nikolaj Bj&oslash;rner. Satisfiability modulo theories: introduction and applications.
 <em>Commun. ACM</em>, 54(9):69-77, 2011. [&nbsp;<a href="http://dl.acm.org/citation.cfm?id=1995394">http</a>&nbsp;]
 </li><li>Dejan Jovanović and Leonardo de&nbsp;Moura. Cutting to the chase solving linear integer arithmetic. In
