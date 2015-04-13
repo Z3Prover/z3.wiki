@@ -3,7 +3,7 @@
 * Try Z3 online at [RiSE4fun](http://rise4fun.com/z3) using  [SMT 2.0](http://rise4fun.com/z3)
 * [Follow Z3 on Facebook](http://www.facebook.com/pages/Z3-Theorem-Prover/121634907904643#!/pages/Z3-Theorem-Prover/121634907904643?v=wall)
 * Browse Z3 Q&A at [StackOverflow](http://stackoverflow.com/questions/tagged/z3)
-* Read our [FAQ]
+* Read our [FAQ](FAQ)
 * [Leo de Moura's Blog](http://research.microsoft.com/en-us/um/people/leonardo/blog.html)
 * (external) [IDE](http://www.fdi.ucm.es/profesor/fernan/ACIDE/html/z3.html) for Z3 based on ACIDE
 * [Python symbolic exploration using Z3](https://github.com/thomasjball/PyExZ3)
