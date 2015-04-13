@@ -31,5 +31,7 @@ The Z3 downloads on this site are available from github under the MIT license.
 There are many ways to contribute to Z3.
 
 * Engage with other Z3 users and developers on [StackOverflow](http://stackoverflow.com/questions/tagged/z3).
-* Contribute tests and benchmarks at [link](http://z3test.codeplex.com).
-* Contribute code. _We only accept pull requests in the branch contrib_. See this [link]( http://research.microsoft.com/en-us/um/people/leonardo/blog/2012/11/19/external-contrib.html) for more details. We initially released the Z3 source code because it  complements our research papers, and may help others to clarify misunderstandings, dispute claims made in our papers, experiment new ideas, reproduce our results, and advance the state-of-the-art.  
+* Contribute tests and benchmarks to [z3test](https://github.com/Z3Prover/z3test).
+* Contribute code. We are currently investigating various ways of accepting code contributions.
+
+We initially released the Z3 source code because it  complements our research papers, and may help others to clarify misunderstandings, dispute claims made in our papers, experiment new ideas, reproduce our results, and advance the state-of-the-art.
