@@ -20,4 +20,4 @@
 * [Building the unstable (work-in-progress) branch](Building the unstable branch) on OSX, Linux and FreeBSD
 
 # Latest activity as RSS feeds
-* On [StackOverflow](http://stackoverflow.com/feeds/tag/z3)
+* Questions on [StackOverflow](http://stackoverflow.com/feeds/tag/z3)
