@@ -14,12 +14,12 @@
 * [Watch Z3 on Channel 9](http://channel9.msdn.com/posts/Peli/The-Z3-Constraint-Solver/)
 
 # Source Code
-* Is here on github.
+* Is here on [github](https://github.com/Z3Prover/z3).
 
-*REMARK:* _master_ is the stable and official branch. _pure_ is a stable branch containing Microsoft-only contributions. The branch _contrib_ should be used to submit external contributions (see this [link]( http://research.microsoft.com/en-us/um/people/leonardo/blog/2012/11/19/external-contrib.html) for more details). All other branches should be viewed as "work in progress", they may contain unstable and/or untested code.
+*REMARK:* _master_ is the stable and official branch. _pure_ is a stable branch containing Microsoft-only contributions. All other branches should be viewed as "work in progress", they may contain unstable and/or untested code. We are currently investigating various ways of accepting code contributions. 
 
 # License
-The Z3 downloads on this site are available from github under the MIT license. 
+The Z3 downloads on this site are available from [github](https://github.com/Z3Prover/z3) under the [MIT license](https://github.com/Z3Prover/z3/blob/master/LICENSE.txt).
 
 # Platforms
 * Supported platforms: Windows, OSX, Linux (Ubuntu, Debian), and FreeBSD
