@@ -17,7 +17,7 @@
 
 # How To
 * [Z3Py on Windows](z3py-win)
-* [Building the unstable (working-in-progress) branch](building-unstable) on OSX, Linux and FreeBSD
+* [Building the unstable (work-in-progress) branch](building-unstable) on OSX, Linux and FreeBSD
 
 # Latest questions at StackOverflow
 {rss:url=http://feeds.feedburner.com/z3questions,titlesOnly=true,max=10}
