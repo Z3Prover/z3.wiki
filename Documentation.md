@@ -19,5 +19,5 @@
 * [Z3Py on Windows](Using Z3Py on Windows)
 * [Building the unstable (work-in-progress) branch](Building the unstable branch) on OSX, Linux and FreeBSD
 
-# Latest questions at StackOverflow
-{rss:url=http://feeds.feedburner.com/z3questions,titlesOnly=true,max=10}
+# Latest activity as RSS feeds
+* On [StackOverflow](http://stackoverflow.com/feeds/tag/z3)
