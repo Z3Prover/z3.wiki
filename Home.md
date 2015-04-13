@@ -22,10 +22,9 @@
 The Z3 downloads on this site are available from github under the MIT license. 
 
 # Platforms
-* Download [pre-compiled binaries](http://z3.codeplex.com/releases) for Windows
+* Download [pre-compiled binaries](https://github.com/Z3Prover/bin) for Windows
 * Supported platforms: Windows, OSX, Linux and FreeBSD
-* Download nightly builds for Windows, Linux Ubuntu, Linux Debian, FreeBSD, and OSX.
-  * [Binaries](https://github.com/Z3Prover/bin)
+* Download nightly builds for Windows, Linux Ubuntu, Linux Debian, FreeBSD, and OSX: [Binaries](https://github.com/Z3Prover/bin)
 * Z3 source code can be compiled using Visual Studio, g++ and clang++
 
 # Contribute
