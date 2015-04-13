@@ -1,7 +1,9 @@
 <div class="wikidoc">
 <ol>
 <li>Nikolaj Bjørner and Karthick Jayaraman.<em><a href="http://research.microsoft.com/en-US/people/nbjorner/icdcit2015.pdf">Checking Cloud Contracts in Microsoft Azure</a>.  Invited paper for </em>ICDCIT February, 2015.</li>
-<li>Karthick Jayaraman, Nikolaj Bjorner, Geoff Outhred, and Charlie Kaufman<a href="http://research.microsoft.com/apps/pubs/default.aspx?id=225826">Automated Analysis and Debugging of Network Connectivity Policies</a>. </li>
+<li>Karthick Jayaraman, Nikolaj Bjorner, Geoff Outhred, and Charlie Kaufman. <a href="http://research.microsoft.com/apps/pubs/default.aspx?id=225826">Automated Analysis and Debugging of Network Connectivity Policies</a>. </li>
+<li>Andreas Fröhlich, Armin Biere, Christoph M. Wintersteiger, Youssef Hamadi:
+Stochastic Local Search for Satisfiability Modulo Theories. AAAI 2015.</li>
 <li>Nikolaj Bjørner and Anh-Dung Phan and Lars Fleckenstein. <em><a href="http://research.microsoft.com/en-US/people/nbjorner/nuz.pdf" >nu-Z: An Optimizing SMT Solver</a>. </em>TACAS April 2015.</li>
 <li>Nikolaj Bjørner and Arie Gurfinkel.<em><a href="http://arieg.bitbucket.org/pdf/polypdr.pdf" target=_self onClick="stc(this, 28)">Property Directed Polyhedral Abstraction.</a>  <em><a class=invalidLink href="/en-us/events/vmcai2015/" target=_self onClick="stc(this, 29)">VMCAI 2015.</a></em></em></li>
 <li>Nikolaj Bjørner and Anh-Dung Phan. <em><a class=invalidLink href="http://research.microsoft.com/en-US/people/nbjorner/scss2014.pdf" target=_self onClick="stc(this, 30)">newZ: Maximal Satisfaction with Z3.</a></em>&nbsp;Invited paper, <a href="http://www.easychair.org/smart-program/SCSS2014/" target=_self onClick="stc(this, 31)">in&nbsp;SCSS 2014</a>.</li>
