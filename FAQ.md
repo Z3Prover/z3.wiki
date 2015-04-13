@@ -1,5 +1,3 @@
-# FAQ
-
 *Q: Where do I report bugs?*  
 Submit bugs using the [issue tracker](https://github.com/Z3Prover/z3/issues/new) and help us verify fixes as they are checked in. Bug reports are very valuable to us. Please do submit them.
 
