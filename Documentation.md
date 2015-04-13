@@ -1,5 +1,5 @@
 # API and Code
-* [API documentation](http://research.microsoft.com/en-us/um/redmond/projects/z3/index.html)
+* [API documentation](http://z3prover.github.io/api/html/index.html)
 * [Implementation (doxygen) documentation](http://research.microsoft.com/en-us/um/redmond/projects/z3/code/index.html)
 
 # Online tutorials
