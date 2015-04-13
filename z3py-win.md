@@ -1,16 +1,32 @@
-To build the *unstable* (work-in-progress) branch on OSX, Linux, and FreeBSD, we should use the following instructions:
+# Installing Z3Py with pre-compiled Windows binaries
+* [Download the latest pre-compile binaries](https://github.com/Z3Prover/bin)
+* Unzip the file in your favorite directory (e.g., c:\z3py)
+* Add the "bin" subdirectory to the environment variables *PYTHONPATH* and *PATH* 
 
-* Retrieve the *unstable* branch using the command
+_Remark_: If you are using a 32-bit Python, then you must download the 32-bit (x86) pre-compiled Z3 binaries even if you have a 64-bit machine. 
 
-`git clone https://github.com/Z3Prover/z3.git -b unstable`
-
-This command will create a new *z3* subdirectory with the source code from the *unstable* branch.
-
-* Create the Makefile and start the build using the commands
+# Compiling and installing Z3Py using Visual Studio (32-bit)
+Download/clone the source code 
 
 ``
-cd z3
+git clone https://github.com/Z3Prover/z3.git
+`` 
+
+Open a Visual Studio Command Prompt, go to the Z3 directory, and execute
+
+``
 python scripts/mk_make.py
 cd build
-make
+nmake
+``
+
+All files necessary to execute Z3Py are located in the *build* directory. Now, we just need to include this directory in the environment variables *PYTHONPATH* and *PATH*
+
+# Compiling and installing Z3Py using Visual Studio (64-bit)
+It is very similar to the 32-bit case. However, we have to use a Visual Studio x64 Command Prompt, and add `-x` to mk_make.py
+
+``
+python scripts/mk_make.py -x
+cd build
+nmake
 ``
