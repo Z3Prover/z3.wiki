@@ -7,6 +7,7 @@
 * [Leo de Moura's Blog](http://research.microsoft.com/en-us/um/people/leonardo/blog.html)
 * (external) [IDE](http://www.fdi.ucm.es/profesor/fernan/ACIDE/html/z3.html) for Z3 based on ACIDE
 * [Python symbolic exploration using Z3](https://github.com/thomasjball/PyExZ3)
+* [Tutorials and Documentation](Documentation)
 
 # Background
 * Browse our [Slides](Slides), read our [Papers](Publications)
