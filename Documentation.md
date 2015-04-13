@@ -16,7 +16,7 @@
 * Engage with other Z3 users and developers on [StackOverflow](http://stackoverflow.com/questions/tagged/z3)
 
 # How To
-* [Z3Py on Windows](z3py-win)
+* [Z3Py on Windows](Using Z3Py on Windows)
 * [Building the unstable (work-in-progress) branch](building-unstable) on OSX, Linux and FreeBSD
 
 # Latest questions at StackOverflow
