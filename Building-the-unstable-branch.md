@@ -1,16 +1,12 @@
-To build the *unstable* (work-in-progress) branch on OSX, Linux, and FreeBSD, we should use the following instructions:
+To build the *unstable* (work-in-progress) branch on OSX, Linux, or FreeBSD, we should use the following instructions:
 
-* Retrieve the *unstable* branch using the command
+Retrieve the source code for the *unstable* branch using the command
 
-`git clone https://github.com/Z3Prover/z3.git -b unstable`
+    git clone https://github.com/Z3Prover/z3.git -b unstable
 
-This command will create a new *z3* subdirectory with the source code from the *unstable* branch.
+This command will create a new *z3* subdirectory with the source code into a newly created directory called `z3`. Now, create the Makefile and start the build using the following commands
 
-* Create the Makefile and start the build using the commands
-
-``
-cd z3
-python scripts/mk_make.py
-cd build
-make
-``
+    cd z3
+    python scripts/mk_make.py
+    cd build
+    make
