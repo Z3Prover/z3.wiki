@@ -14,8 +14,5 @@ See directory *src/api* for all available APIs.
 *Q: What is the license for Z3?*  
 Z3 is published under the [MIT license](https://github.com/Z3Prover/z3/blob/master/LICENSE.txt).
 
-*Q: Can I use Z3 for commercial purposes?*  
-Yes.
-
 *Q: How can I download Z3 version < 4.2?*  
 The page [Older Versions](http://z3.codeplex.com/wikipage?title=Older%20Versions) contains Z3 releases from the time before we released the source code.
