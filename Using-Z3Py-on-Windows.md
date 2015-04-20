@@ -14,19 +14,15 @@ git clone https://github.com/Z3Prover/z3.git
 
 Open a Visual Studio Command Prompt, go to the Z3 directory, and execute
 
-``
-python scripts/mk_make.py
-cd build
-nmake
-``
+    python scripts/mk_make.py
+    cd build
+    nmake
 
 All files necessary to execute Z3Py are located in the *build* directory. Now, we just need to include this directory in the environment variables *PYTHONPATH* and *PATH*
 
 # Compiling and installing Z3Py using Visual Studio (64-bit)
 It is very similar to the 32-bit case. However, we have to use a Visual Studio x64 Command Prompt, and add `-x` to mk_make.py
 
-``
-python scripts/mk_make.py -x
-cd build
-nmake
-``
+    python scripts/mk_make.py -x
+    cd build
+    nmake
