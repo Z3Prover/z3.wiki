@@ -8,7 +8,7 @@
 * [Z3 strategies](http://rise4fun.com/Z3/tutorial/strategies)
 
 # Background material
-* Browse our [Slides]
+* Browse our [Slides](Slides)
 * Read our [Papers](Publications)
 
 # Bug Reports & Questions:
