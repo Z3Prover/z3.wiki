@@ -24,8 +24,8 @@ The Z3 downloads on this site are available from [github](https://github.com/Z3P
 
 # Platforms
 * Supported platforms: Windows, OSX, Linux (Ubuntu, Debian), and FreeBSD
-* Download [pre-compiled binary releases](https://github.com/Z3Prover/bin/releases)
-* Download nightly builds for Windows, Linux Ubuntu, Linux Debian, FreeBSD, and OSX: [nightly binaries](https://github.com/Z3Prover/bin/nightly)
+* Download [pre-compiled binary releases](https://github.com/Z3Prover/bin/tree/master/releases)
+* Download nightly builds for Windows, Linux Ubuntu, Linux Debian, FreeBSD, and OSX: [nightly binaries](https://github.com/Z3Prover/bin/tree/master/nightly)
 * Z3 source code can be compiled using Visual Studio, g++ and clang++
 
 # Contribute
