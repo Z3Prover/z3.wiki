@@ -17,7 +17,8 @@
 # Source Code
 * Is here on [github](https://github.com/Z3Prover/z3).
 
-*REMARK:* _master_ is the stable and official branch. _pure_ is a stable branch containing Microsoft-only contributions. All other branches should be viewed as "work in progress", they may contain unstable and/or untested code. We are currently investigating various ways of accepting code contributions. 
+*REMARK:* _master_ is the official branch and all new contributions are added to _master_ directly. 
+_pure_ and _unstable_ are branches that are kept only as backups and should not be used. All other branches should be viewed as "work in progress", they may contain unstable and/or untested code. 
 
 # License
 The Z3 downloads on this site are available from [github](https://github.com/Z3Prover/z3) under the [MIT license](https://github.com/Z3Prover/z3/blob/master/LICENSE.txt).
@@ -25,7 +26,7 @@ The Z3 downloads on this site are available from [github](https://github.com/Z3P
 # Platforms
 * Supported platforms: Windows, OSX, Linux (Ubuntu, Debian), and FreeBSD
 * Download [pre-compiled binary releases for Windows](https://github.com/Z3Prover/bin)
-* Download nightly (unstable) builds for Windows, Linux Ubuntu, Linux Debian, FreeBSD, and OSX: [nightly binaries](https://github.com/Z3Prover/bin)
+* Download nightly builds for Windows, Linux Ubuntu, Linux Debian, FreeBSD, and OSX: [nightly binaries](https://github.com/Z3Prover/bin)
 * Z3 source code can be compiled using Visual Studio, g++ and clang++
 
 # Contribute
