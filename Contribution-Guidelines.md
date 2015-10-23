@@ -90,7 +90,7 @@ For prototypes and experiments, note that you can publish links to your own fork
 
 ###Coding guidelines
 
-Use common sense when contributing code - make an effort to use a similar style to nearby existing code. Strict requirements are that we do not want any TAB characters in the source code; use 4 spaces instead, and that all new files must contain a copyright attribution of the following form:
+Use common sense when contributing code - make an effort to use a similar style to nearby existing code. Strict requirements are that we do not want any TAB characters in the source code; use 4 spaces instead. Further, all new files, including test cases and other types of files, must contain a copyright attribution of the following form:
 
     Copyright (c) Microsoft Corporation. All Rights Reserved. 
 
