@@ -8,7 +8,7 @@ Engage with other Z3 users and developers on [StackOverflow](http://stackoverflo
 Z3 can be compiled on Windows, OSX, Linux (Debian, Ubuntu), and FreeBSD. We have successfully compiled it using Visual Studio, g++ and clang++, and we publish [releases and nightly builds](https://github.com/Z3Prover/bin) for them.
 
 *Q: Which API should I use?*  
-We provide APIs for many different programming languages: C, C++, .Net, Python, and OCaml.
+We provide APIs for many different programming languages: C, C++, .Net, Python, Java, and OCaml.
 See directory *src/api* for all available APIs.
 
 *Q: What is the license for Z3?*  
