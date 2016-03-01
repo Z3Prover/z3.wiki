@@ -46,7 +46,7 @@ For contributions that include a significant amount of source code, please follo
 - Create a new branch that has a descriptive name.
 - Make sure your branch is set up to follow Z3's master branch.
 - Commit changes to your branch and push them to your fork.
-- Test your code on at least two platforms, a recent version of Windows and at least one Linux or OSX system. If you are unable to comply wit this requirement, please ask for help in the [issue tracker](https://github.com/Z3Prover/z3/issues).
+- Test your code on at least two platforms, a recent version of Windows and at least one Linux or OSX system. If you are unable to comply with this requirement, please ask for help in the [issue tracker](https://github.com/Z3Prover/z3/issues).
 - Submit a pull request and include a clear statement about how your code was tested in the pull request comments.
 
 If you're unfamiliar with pull requests, take a look at [Using pull requests](https://help.github.com/articles/using-pull-requests/); Z3 uses the Fork & Pull model.
