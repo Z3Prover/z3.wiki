@@ -16,7 +16,7 @@
 * Engage with other Z3 users and developers on [StackOverflow](http://stackoverflow.com/questions/tagged/z3)
 
 # Axiom Profiling
-* [Z3 Axiom Profiler](http://vcc.codeplex.com/)
+* [Z3 Axiom Profiler is a part of VCC](http://vcc.codeplex.com/)
 
 # How To
 * [Z3Py on Windows](Using Z3Py on Windows)
