@@ -15,6 +15,9 @@
 * [Submit bug reports](https://github.com/Z3Prover/z3/issues/new)
 * Engage with other Z3 users and developers on [StackOverflow](http://stackoverflow.com/questions/tagged/z3)
 
+# Axiom Profiling
+* [Z3 Axiom Profiler](http://vcc.codeplex.com/)
+
 # How To
 * [Z3Py on Windows](Using Z3Py on Windows)
 * [Building the unstable (work-in-progress) branch](Building the unstable branch) on OSX, Linux and FreeBSD
