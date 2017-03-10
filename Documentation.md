@@ -16,6 +16,7 @@
 * Engage with other Z3 users and developers on [StackOverflow](http://stackoverflow.com/questions/tagged/z3)
 
 # Axiom Profiling
+* [SMT Axiom Profiler from ETH Zurich - an upgrade to the VCC axiom profiler](https://bitbucket.org/viperproject/axiom-profiler)
 * [Z3 Axiom Profiler is a part of VCC](http://vcc.codeplex.com/)
 
 # How To
