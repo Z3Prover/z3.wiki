@@ -1,6 +1,8 @@
 # API and Code
 * [API documentation](http://z3prover.github.io/api/html/index.html)
+<!---
 * [Implementation (doxygen) documentation](http://research.microsoft.com/en-us/um/redmond/projects/z3/code/index.html)
+--->
 
 # Online tutorials
 * [Z3 SMT 2.0](http://rise4fun.com/z3/tutorial/guide)
