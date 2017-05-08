@@ -34,6 +34,6 @@ There are many ways to contribute to Z3.
 * Engage with other Z3 users and developers on [StackOverflow](http://stackoverflow.com/questions/tagged/z3).
 * Contribute tests and benchmarks to [z3test](https://github.com/Z3Prover/z3test).
 * Contribute code. 
-* For more information see [contribution guidelines](Contribution Guidelines).
+* For more information see [contribution guidelines](Contribution-Guidelines).
 
 We initially released the Z3 source code because it  complements our research papers, and may help others to clarify misunderstandings, dispute claims made in our papers, experiment new ideas, reproduce our results, and advance the state-of-the-art.
