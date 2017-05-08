@@ -1,9 +1,9 @@
-#Contribution Guidelines
+# Contribution Guidelines
 
 There are many ways to contribute to Z3, and the Z3 team is grateful for all contributions. This overview summarizes the most important steps to get you started as a contributor.
 
 
-##What to contribute?
+## What to contribute?
 
 - Engage with other Z3 users and developers on [StackOverflow](http://stackoverflow.com/questions/tagged/z3).
 - Report bugs to the [Z3 issue tracker](https://github.com/Z3Prover/z3/issues).
@@ -24,21 +24,21 @@ When submitting bug reports, please consider providing the following information
 - Version: The Z3 version (run `z3 -h`, include the hash code if it reports one). If you are using any of the APIs, please include the programming language, the platform, and the version of the compiler you use to compile your application (and if you compile Z3 yourself, include platform and compiler version used for this purpose too).
 
 
-##CLA
+## CLA
 
 Contributors wanting to contribute code are required to sign a [Contribution License Agreement](https://cla.microsoft.com/) (CLA) before any pull requests can be considered. After submitting a request via the provided form, electronically sign the CLA when you receive the email containing the link to the document. This only needs to be done once for each Microsoft OSS project you contribute to.
 
 Please note that your employer may have to agree to the CLA if you want to contribute code in the course of work for you employer.
 
 
-##Tests and Benchmarks
+## Tests and Benchmarks
 
 We are grateful for any contributions to our [test repository](https://github.com/Z3Prover/z3test). Especially where API usage is concerned, we currently do not have a great deal of test cases. 
 
 Performance benchmarks are very welcome as well. If you do have benchmarks in SMT2 format to contribute, please consider sending them to [SMT-LIB](http://www.smtlib.org/).
 
 
-##Code contributions
+## Code contributions
 
 For contributions that include a significant amount of source code, please follow these steps:
 
@@ -54,7 +54,7 @@ If you're unfamiliar with pull requests, take a look at [Using pull requests](ht
 Small changes like corrections in the documentations and code contributions of less than 15 lines of code do not require a CLA to be in place if no intellectual property is contained in the contribution.
 
 
-##Bug fixes
+## Bug fixes
 
 Everybody is welcome to submit bug fixes to issues reported in the [issue tracker](https://github.com/Z3Prover/z3/issues). Please follow these steps to make everything as smooth as possible:
 
@@ -64,7 +64,7 @@ Everybody is welcome to submit bug fixes to issues reported in the [issue tracke
 - Submit a pull request, making sure to link to the respective issue in the tracker.
 
 
-##Example code, documentation, tutorials
+## Example code, documentation, tutorials
 
 Before preparing any submissions of this category, please make sure that they are wanted and appreciated. Simply open an issue in the [issue tracker](https://github.com/Z3Prover/z3/issues) so that other developers and users can provide feedback before you invest significant effort.
 
@@ -73,12 +73,12 @@ Before preparing any submissions of this category, please make sure that they ar
 - API Documentation is automatically generated from the source code for the most part, so fixes and updates to the API documentation will are handled just like general code contributions.
 
 
-##Package management systems
+## Package management systems
 
 We actively encourage others to publish packages for their favorite package management system. Scripts to generate packages may be published in a separate Z3Prover/* repository. A long-term commitment to maintenance of the packages is required from the submitter. To that end, please add a file called MAINTAINER containing your name and e-mail address alongside the package scripts.
 
 
-##New features
+## New features
 
 Before implementing any new features, please make sure that they are welcome. Some new features may not align with our plans and strategy, and if that is the case, we would like to tell you so before you invest significant effort. 
 
@@ -88,7 +88,7 @@ Note that any new feature that will require maintenance in the future must have 
 
 For prototypes and experiments, note that you can publish links to your own fork of Z3. Prototypes that are not fully featured or components that will not be maintained in the future can be archived in your own fork and branches without inconveniencing other users.
 
-###Coding guidelines
+### Coding guidelines
 
 Use common sense when contributing code - make an effort to use a similar style to nearby existing code. Strict requirements are that we do not want any TAB characters in the source code; use 4 spaces instead. Further, all new files, including test cases and other types of files, must contain a copyright attribution of the following form:
 
