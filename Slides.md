@@ -8,6 +8,7 @@
 
 ## Tutorials and Summer Schools
 
+* [Summer School on Formal Techniques](http://fm.csl.sri.com/SSFT14/), Menlo Park, 2014.
 * [First Summer School on Formal Techniques](http://fm.csl.sri.com/SSFT11/), Menlo Park, 2011.
 * Satisfiability Modulo Theories (SMT): Ideas and Applications, Universita Degli Studi di Milano, Italy, March 2010 ([part 1](http://leodemoura.github.io/files/milan2010_part1.pdf), [part 2](http://leodemoura.github.io/files/milan2010_part2.pdf), [part 3](http://leodemoura.github.io/files/milan2010_part3.pdf), [part 4](http://leodemoura.github.io/files/milan2010_part4.pdf), [assignment](http://leodemoura.github.io/files/milan2010_assignment.pdf)).
 * [Satisfiability with and without theories](http://leodemoura.github.io/files/kr2010.pdf), Invited tutorial at [KR'2010](http://www.scs.ryerson.ca/~kr2010/conference_program.html), Toronto, Canada, 2010
