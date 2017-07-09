@@ -10,6 +10,7 @@
 ## Tutorials and Summer Schools
 
 * [Summer School on Formal Techniques](http://fm.csl.sri.com/SSFT14/), Menlo Park, 2014.
+* [Verified Software Summer School, Shanghai, Aug 2012](http://www.verifiedsoft.com/) [Lecture 1](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/nbjorner-shanghai-8-29-2012.pptx) [Lecture 2](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/nbjorner-shanghai-8-30-2012.pptx) [Lecture 3](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/nbjorner-shanghai-8-31-a-2012.pptx) [Lecture 4](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/nbjorner-shanghai-8-31-b-2012.pptx) 
 * [First Summer School on Formal Techniques](http://fm.csl.sri.com/SSFT11/), Menlo Park, 2011.
 * Satisfiability Modulo Theories (SMT): Ideas and Applications, Universita Degli Studi di Milano, Italy, March 2010 ([part 1](http://leodemoura.github.io/files/milan2010_part1.pdf), [part 2](http://leodemoura.github.io/files/milan2010_part2.pdf), [part 3](http://leodemoura.github.io/files/milan2010_part3.pdf), [part 4](http://leodemoura.github.io/files/milan2010_part4.pdf), [assignment](http://leodemoura.github.io/files/milan2010_assignment.pdf)).
 * [Satisfiability with and without theories](http://leodemoura.github.io/files/kr2010.pdf), Invited tutorial at [KR'2010](http://www.scs.ryerson.ca/~kr2010/conference_program.html), Toronto, Canada, 2010
