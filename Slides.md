@@ -2,9 +2,10 @@
 
 ## Introductory
 
-* [Z3: An Efficient SMT Solver (PDF)](http://nikolajbjorner.github.io/slides/Z3_System.pdf), TACAS, Budapest, Hungary, 2008 ([Powerpoint Slides](http://nikolajbjorenr/github.io/slides/Z3_System.pptx)).
+* [Z3: An Efficient SMT Solver (PDF)](http://nikolajbjorner.github.io/slides/Z3_System.pdf), TACAS, Budapest, Hungary, 2008 ([Powerpoint Slides](http://nikolajbjorner.github.io/slides/Z3_System.pptx)).
 * [SMT@Microsoft](http://leodemoura.github.io/files/mpi2009.pdf), [Max Planck Institut Informatik](http://www.mpi-inf.mpg.de/), Germany, 2009.
 * [Satisfiability Modulo Theories: An Appetizer](http://leodemoura.github.io/files/sbmf09-slides.pdf), [SBMF 2009](http://sbmf2009.inf.ufrgs.br), Gramado, Brazil ([Powerpoint Slides](http://leodemoura.github.io/files/sbmf2009.pptx))
+* [Programming constraint services with Z3](http://theory.stanford.edu/~nikolaj/nus.html) [NUS 2016]
 
 ## Tutorials and Summer Schools
 
