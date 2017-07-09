@@ -5,10 +5,11 @@
 * [Z3: An Efficient SMT Solver (PDF)](http://nikolajbjorner.github.io/slides/Z3_System.pdf), TACAS, Budapest, Hungary, 2008 ([Powerpoint Slides](http://nikolajbjorner.github.io/slides/Z3_System.pptx)).
 * [SMT@Microsoft](http://leodemoura.github.io/files/mpi2009.pdf), [Max Planck Institut Informatik](http://www.mpi-inf.mpg.de/), Germany, 2009.
 * [Satisfiability Modulo Theories: An Appetizer](http://leodemoura.github.io/files/sbmf09-slides.pdf), [SBMF 2009](http://sbmf2009.inf.ufrgs.br), Gramado, Brazil ([Powerpoint Slides](http://leodemoura.github.io/files/sbmf2009.pptx))
-* [Programming constraint services with Z3](http://theory.stanford.edu/~nikolaj/nus.html) [NUS 2016]
+
 
 ## Tutorials and Summer Schools
 
+* [Programming constraint services with Z3](http://theory.stanford.edu/~nikolaj/nus.html) [NUS 2016]
 * [Summer School on Formal Techniques](http://fm.csl.sri.com/SSFT14/), Menlo Park, 2014.
 * [Verified Software Summer School, Shanghai, Aug 2012](http://www.verifiedsoft.com/) [Lecture 1](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/nbjorner-shanghai-8-29-2012.pptx) [Lecture 2](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/nbjorner-shanghai-8-30-2012.pptx) [Lecture 3](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/nbjorner-shanghai-8-31-a-2012.pptx) [Lecture 4](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/nbjorner-shanghai-8-31-b-2012.pptx) 
 * [First Summer School on Formal Techniques](http://fm.csl.sri.com/SSFT11/), Menlo Park, 2011.
