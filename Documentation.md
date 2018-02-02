@@ -23,7 +23,6 @@
 
 # How To
 * [Z3Py on Windows](https://github.com/Z3Prover/z3/wiki/Using-Z3Py-on-Windows)
-* [Building the unstable (work-in-progress) branch](Building the unstable branch) on OSX, Linux and FreeBSD
 
 # Latest activity as RSS feeds
 * Questions on [StackOverflow](http://stackoverflow.com/feeds/tag/z3)
