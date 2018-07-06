@@ -29,6 +29,9 @@ The Z3 downloads on this site are available from [github](https://github.com/Z3P
 * Download [automatically compiled nightly binaries](https://github.com/Z3Prover/bin/tree/master/nightly) (may be unstable)
 * Z3 source code can be compiled using Visual Studio, g++ and clang++
 
+# Power Tools
+* The ETH Zurich Axiom Profiler
+
 # Contribute
 There are many ways to contribute to Z3.
 
