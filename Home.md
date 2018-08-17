@@ -5,10 +5,16 @@
 * Browse Z3 Q&A at [StackOverflow](http://stackoverflow.com/questions/tagged/z3)
 * Read our [FAQ](FAQ)
 * [Leo de Moura's Blog](http://research.microsoft.com/en-us/um/people/leonardo/blog.html)
-* (external) [IDE](http://www.fdi.ucm.es/profesor/fernan/ACIDE/html/z3.html) for Z3 based on ACIDE
-* [Quick Introduction to SAT/SMT solvers and symbolic execution](https://yurichev.com/writings/SAT_SMT_draft-EN.pdf) An excellent source of well-worked through and motivating examples of using Z3's python interface.
+
 * [Python symbolic exploration using Z3](https://github.com/thomasjball/PyExZ3)
 * [Tutorials and Documentation](Documentation)
+
+# On the web
+* [Checking Firewalls](https://medium.com/@ahelwer/checking-firewall-equivalence-with-z3-c2efe5051c8f) by Andrew Helwer.
+* [Quick Introduction to SAT/SMT solvers and symbolic execution](https://yurichev.com/writings/SAT_SMT_draft-EN.pdf) An excellent source of well-worked through and motivating examples of using Z3's python interface.
+* [Ransomware and Z3](https://0xec.blogspot.com/2016/04/reversing-petya-ransomware-with.html) by 0xec.
+* [IDE](http://www.fdi.ucm.es/profesor/fernan/ACIDE/html/z3.html) for Z3 based on ACIDE
+
 
 # Background
 * Browse our [Slides](Slides), read our [Papers](Publications)
