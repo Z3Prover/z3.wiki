@@ -36,7 +36,7 @@ The Z3 downloads on this site are available from [github](https://github.com/Z3P
 * Z3 source code can be compiled using Visual Studio, g++ and clang++
 
 # Power Tools
-* The ETH Zurich Axiom Profiler
+* The [Axiom Profiler](https://bitbucket.org/viperproject/axiom-profiler/src/default/) currently developed by ETH Zurich
 
 # Contribute
 There are many ways to contribute to Z3.
