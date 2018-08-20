@@ -11,6 +11,7 @@
 
 # On the web
 * [Checking Firewalls](https://medium.com/@ahelwer/checking-firewall-equivalence-with-z3-c2efe5051c8f) by Andrew Helwer.
+* [Z3 in Dynamics Product Configurator](https://blogs.msdn.microsoft.com/axmfg/2018/07/11/product-configuration-performance-with-z3/) by Dennis Conrad.
 * [Quick Introduction to SAT/SMT solvers and symbolic execution](https://yurichev.com/writings/SAT_SMT_draft-EN.pdf) An excellent source of well-worked through and motivating examples of using Z3's python interface.
 * [Ransomware and Z3](https://0xec.blogspot.com/2016/04/reversing-petya-ransomware-with.html) by 0xec.
 * [IDE](http://www.fdi.ucm.es/profesor/fernan/ACIDE/html/z3.html) for Z3 based on ACIDE
