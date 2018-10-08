@@ -1,7 +1,7 @@
 # Installing Z3Py with pre-compiled Windows binaries
 * [Download the latest pre-compiled binaries](https://github.com/Z3Prover/bin)
 * Unzip the file in your favorite directory (e.g., c:\z3py)
-* Add the "bin" subdirectory to the environment variable *PATH* and the "bin\python" subdirectory to the environment variable *PYTHONPATH*
+* Add the "bin" subdirectory to the environment variable *PATH* and the "bin\python\z3" subdirectory to the environment variable *PYTHONPATH*
 
 _Remark_: If you are using a 32-bit Python, then you must download the 32-bit (x86) pre-compiled Z3 binaries even if you have a 64-bit machine. 
 
