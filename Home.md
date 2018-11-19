@@ -37,6 +37,7 @@
 
 # External bindings
 Contact the creator of the package for any support issues.
+* [NuGet](https://www.nuget.org/packages/Microsoft.Z3.x64/)
 * [OCaml](https://opam.ocaml.org/packages/z3/)
 * [Python/Pip](https://pypi.org/project/z3-solver/)
 
