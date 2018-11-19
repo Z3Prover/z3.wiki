@@ -28,8 +28,6 @@
 
 *REMARK:* _master_ is the official branch and all new contributions including bugfixes are added to _master_ directly. _pure_ and _unstable_ are branches that are kept only as backups and should not be used. All other branches should be viewed as "work in progress", they may contain unstable and/or untested code. 
 
-# License
-The Z3 downloads on this site are available from [github](https://github.com/Z3Prover/z3) under the [MIT license](https://github.com/Z3Prover/z3/blob/master/LICENSE.txt).
 
 # Platforms
 * Supported platforms: Windows, OSX, Linux (Ubuntu, Debian), and FreeBSD
@@ -37,8 +35,16 @@ The Z3 downloads on this site are available from [github](https://github.com/Z3P
 * Download [automatically compiled nightly binaries](https://github.com/Z3Prover/bin/tree/master/nightly) (may be unstable)
 * Z3 source code can be compiled using Visual Studio, g++ and clang++
 
+# External bindings
+Contact the creator of the package for any support issues.
+* [OCaml](https://opam.ocaml.org/packages/z3/)
+* [Python/Pip](https://pypi.org/project/z3-solver/)
+
 # Power Tools
 * The [Axiom Profiler](https://bitbucket.org/viperproject/axiom-profiler/src/default/) currently developed by ETH Zurich
+
+# License
+The Z3 downloads on this site are available from [github](https://github.com/Z3Prover/z3) under the [MIT license](https://github.com/Z3Prover/z3/blob/master/LICENSE.txt).
 
 # Contribute
 There are many ways to contribute to Z3.
