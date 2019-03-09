@@ -41,6 +41,7 @@ Contact the creator of the package for any support issues.
 * [OCaml](https://opam.ocaml.org/packages/z3/)
 * [Python/Pip](https://pypi.org/project/z3-solver/)
 * [Rust](https://docs.rs/z3-sys/)
+* [Vcpkg](https://github.com/Microsoft/vcpkg/tree/master/ports/z3)
 
 # Power Tools
 * The [Axiom Profiler](https://bitbucket.org/viperproject/axiom-profiler/src/default/) currently developed by ETH Zurich
