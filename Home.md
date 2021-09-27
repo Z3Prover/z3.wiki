@@ -1,7 +1,7 @@
 
 # Information 
 * Z3 is an SMT solver and supports the [SMTLIB](http://smtlib.cs.uiowa.edu/) format.
-* Try Z3 online at [RiSE4fun](http://rise4fun.com/z3) using  [SMT 2.0](http://rise4fun.com/z3)
+* Try Z3 in your browser from [z3-play](https://jfmc.github.io/z3-play/) using  [SMT 2.0](http://rise4fun.com/z3)
 * [Follow Z3 on Facebook](http://www.facebook.com/pages/Z3-Theorem-Prover/121634907904643#!/pages/Z3-Theorem-Prover/121634907904643?v=wall)
 * Browse Z3 Q&A at [StackOverflow](http://stackoverflow.com/questions/tagged/z3)
 * Read our [FAQ](FAQ)
