@@ -5,12 +5,8 @@
 --->
 
 # Online tutorials
-* [Z3 SMT 2.0](https://jfmc.github.io/z3-play/)
+* [Z3 SMTLIB](https://microsoft.github.io/z3guide)
 
-<!---
-* [Z3 fixed-points](http://rise4fun.com/Z3/tutorialcontent/fixedpoints)
-* [Z3 strategies](http://rise4fun.com/Z3/tutorial/strategies)
---->
 
 # Background material
 * Browse our [Slides](Slides)
