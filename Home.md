@@ -42,7 +42,7 @@ Contact the creator of the package for any support issues.
 * [NuGet](https://www.nuget.org/packages/Microsoft.Z3.x64/)
 * [OCaml](https://opam.ocaml.org/packages/z3/)
 * [Python/Pip](https://pypi.org/project/z3-solver/)
-* [Rust](https://docs.rs/z3-sys/)
+* [Rust](https://docs.rs/z3/)
 * [Vcpkg](https://github.com/Microsoft/vcpkg/tree/master/ports/z3)
 
 # Power Tools
