@@ -1,13 +1,9 @@
 
 # Information 
 * Z3 is an SMT solver and supports the [SMTLIB](http://smtlib.cs.uiowa.edu/) format.
-* Try Z3 in your browser from [z3-play](https://jfmc.github.io/z3-play/) using  [SMT 2.0](http://rise4fun.com/z3)
-* [Follow Z3 on Facebook](http://www.facebook.com/pages/Z3-Theorem-Prover/121634907904643#!/pages/Z3-Theorem-Prover/121634907904643?v=wall)
+* Try Z3 in your [browser](https://microsoft.github.io/z3guide).
 * Browse Z3 Q&A at [StackOverflow](http://stackoverflow.com/questions/tagged/z3)
 * Read our [FAQ](FAQ)
-* [Leo de Moura's Blog](http://research.microsoft.com/en-us/um/people/leonardo/blog.html)
-
-* [Python symbolic exploration using Z3](https://github.com/thomasjball/PyExZ3)
 * [Tutorials and Documentation](Documentation)
 
 # On the web
@@ -16,14 +12,16 @@
 * [Quick Introduction to SAT/SMT solvers and symbolic execution](https://yurichev.com/writings/SAT_SMT_draft-EN.pdf) An excellent source of well-worked through and motivating examples of using Z3's python interface.
 * [Ransomware and Z3](https://0xec.blogspot.com/2016/04/reversing-petya-ransomware-with.html) by 0xec.
 * [IDE](http://www.fdi.ucm.es/profesor/fernan/ACIDE/html/z3.html) for Z3 based on ACIDE
-
+* [Leo de Moura's Blog](http://research.microsoft.com/en-us/um/people/leonardo/blog.html)
+* [Python symbolic exploration using Z3](https://github.com/thomasjball/PyExZ3)
 
 # Background
-* A [Programming Z3, a tutorial](http://theory.stanford.edu/~nikolaj/programmingz3.html).
+* [Programming Z3, a tutorial](https://z3prover.github.io/papers/programmingz3.html).
+* [Z3 internals, a tutorial](https://z3prover.github.io/papers/internals.html). 
 * [Diagnosing Z3 proof failures](http://fstar-lang.org/tutorial/book/under_the_hood/uth_smt.html#understanding-how-f-uses-z3).
 * Browse our [Slides](Slides), read our [Papers](Publications)
 * Papers citing Z3 at [Google Scholar](http://scholar.google.com/scholar?cites=4828743947843773221&as_sdt=5,48&sciodt=0,48&hl=en)
-* [Watch Z3 on Channel 9](http://channel9.msdn.com/posts/Peli/The-Z3-Constraint-Solver/)
+
 
 # Source Code
 * Is here on [github](https://github.com/Z3Prover/z3).
