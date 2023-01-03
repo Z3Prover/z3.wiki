@@ -17,7 +17,7 @@
 
 # Background
 * [Programming Z3, a tutorial](https://z3prover.github.io/papers/programmingz3.html).
-* [Z3 internals, a tutorial](https://z3prover.github.io/papers/internals.html). 
+* [Z3 internals, a tutorial](https://z3prover.github.io/papers/z3internals.html). 
 * [Diagnosing Z3 proof failures](http://fstar-lang.org/tutorial/book/under_the_hood/uth_smt.html#understanding-how-f-uses-z3).
 * Browse our [Slides](Slides), read our [Papers](Publications)
 * Papers citing Z3 at [Google Scholar](http://scholar.google.com/scholar?cites=4828743947843773221&as_sdt=5,48&sciodt=0,48&hl=en)
