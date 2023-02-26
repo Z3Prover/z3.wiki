@@ -43,6 +43,7 @@ Contact the creator of the package for any support issues.
 * [Python/Pip](https://pypi.org/project/z3-solver/)
 * [Rust](https://docs.rs/z3/)
 * [Vcpkg](https://github.com/Microsoft/vcpkg/tree/master/ports/z3)
+* [Ruby](https://github.com/taw/z3)
 
 # Power Tools
 * The [Axiom Profiler](https://github.com/viperproject/axiom-profiler) currently developed by ETH Zurich
