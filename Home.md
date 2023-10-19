@@ -2,7 +2,7 @@
 # Information 
 * Z3 is an SMT solver and supports the [SMTLIB](http://smtlib.cs.uiowa.edu/) format.
 * Try Z3 in your [browser](https://microsoft.github.io/z3guide).
-* Browse Z3 Q&A at [StackOverflow](http://stackoverflow.com/questions/tagged/z3)
+* Browse Z3 Q&A at [Stack Overflow](http://stackoverflow.com/questions/tagged/z3)
 * Read our [FAQ](FAQ)
 * [Tutorials and Documentation](Documentation)
 
@@ -54,7 +54,7 @@ The Z3 downloads on this site are available from [github](https://github.com/Z3P
 # Contribute
 There are many ways to contribute to Z3.
 
-* Engage with other Z3 users and developers on [StackOverflow](http://stackoverflow.com/questions/tagged/z3).
+* Engage with other Z3 users and developers on [Stack Overflow](http://stackoverflow.com/questions/tagged/z3).
 * Contribute tests and benchmarks to [z3test](https://github.com/Z3Prover/z3test).
 * Contribute code. 
 * For more information see [contribution guidelines](Contribution-Guidelines).
