@@ -1,5 +1,5 @@
 
-# Information 
+# Information  
 * Z3 is an SMT solver and supports the [SMTLIB](http://smtlib.cs.uiowa.edu/) format.
 * Try Z3 in your [browser](https://microsoft.github.io/z3guide).
 * Browse Z3 Q&A at [Stack Overflow](http://stackoverflow.com/questions/tagged/z3)
