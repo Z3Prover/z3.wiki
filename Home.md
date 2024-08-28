@@ -46,7 +46,7 @@ Contact the creator of the package for any support issues.
 * [Ruby](https://github.com/taw/z3)
 
 # Power Tools
-* The [Axiom Profiler](https://github.com/viperproject/axiom-profiler) currently developed by ETH Zurich
+* The [Axiom Profiler](https://github.com/viperproject/axiom-profiler-2) currently developed by ETH Zurich
 
 # License
 The Z3 downloads on this site are available from [github](https://github.com/Z3Prover/z3) under the [MIT license](https://github.com/Z3Prover/z3/blob/master/LICENSE.txt).
