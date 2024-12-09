@@ -38,7 +38,7 @@
 # External bindings
 Contact the creator of the package for any support issues.
 * [guile-z3](https://git.lepiller.eu/guile-z3)
-* [NuGet](https://www.nuget.org/packages/Microsoft.Z3.x64/)
+* [NuGet](https://www.nuget.org/packages/Microsoft.Z3/)
 * [OCaml](https://opam.ocaml.org/packages/z3/)
 * [Python/Pip](https://pypi.org/project/z3-solver/)
 * [Rust](https://docs.rs/z3/)
