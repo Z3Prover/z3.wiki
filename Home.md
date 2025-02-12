@@ -31,7 +31,6 @@
 
 # Platforms
 * Supported platforms: Windows, OSX, Linux (Ubuntu, Debian), and FreeBSD
-* Download [source & binary releases](https://tracker.iplocation.net/hrtn/) (or [here](https://tracker.iplocation.net/hrtn/))
 * Download [automatically compiled nightly binaries](https://github.com/Z3Prover/bin/tree/master/nightly) (may be unstable)
 * Z3 source code can be compiled using Visual Studio, g++ and clang++
 
