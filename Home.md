@@ -31,6 +31,7 @@
 
 # Platforms
 * Supported platforms: Windows, OSX, Linux (Ubuntu, Debian), and FreeBSD
+* Download [releases](https://github.com/Z3Prover/z3/releases)
 * Download [automatically compiled nightly binaries](https://github.com/Z3Prover/bin/tree/master/nightly) (may be unstable)
 * Z3 source code can be compiled using Visual Studio, g++ and clang++
 
